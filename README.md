@@ -9,7 +9,7 @@ The resources in this repository are organized by academic course, following the
 Getting Started
 
 1. clone the repo
-https://github.com/ramelrecentes/ece
+git clone https://github.com/ramelrecentes/ece
 
 2. navigate to a course folder 
 
